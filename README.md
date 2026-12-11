@@ -52,7 +52,7 @@ Explores customer information and customer-related business data.
 
 ### Executive Dashboard
 
-![Executive Dashboard](./Executive-Dashboard.png)
+![Executive Dashboard](./Adventure Dashboard/Executive-Dashboard.png)
 ### 2. Customer Analysis Dashboard
 ![Customer Analysis](Customer-Analysis.png)
 
