@@ -48,8 +48,11 @@ Explores customer information and customer-related business data.
 
   
 ### 1. Executive Dashboard
-![Executive Dashboard](Executive-Dashboard.png)
+## Dashboard Screenshots
 
+### Executive Dashboard
+
+![Executive Dashboard](./Executive-Dashboard.png)
 ### 2. Customer Analysis Dashboard
 ![Customer Analysis](Customer-Analysis.png)
 
