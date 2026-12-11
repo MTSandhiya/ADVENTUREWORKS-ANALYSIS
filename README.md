@@ -46,20 +46,18 @@ Explores customer information and customer-related business data.
   
 **6. DashBoard Sceenshots**
 
-## Dashboard Screenshots
 
 ### 1. Executive Dashboard
-![Executive Dashboard](./Adventure%20Dashboard/Executive%20Dashboard.PNG)
+![Executive Dashboard](./Executive%20Dashboard.PNG)
 
 ### 2. Customer Analysis
-![Customer Analysis](./Adventure%20Dashboard/Customer%20Analysis.PNG)
+![Customer Analysis](./Customer%20Analysis.PNG)
 
 ### 3. Map Analysis
-![Map Analysis](./Adventure%20Dashboard/Map%20Analysis.PNG)
+![Map Analysis](./Map%20Analysis.PNG)
 
 ### 4. Product Analysis
-![Product Analysis](./Adventure%20Dashboard/Product%20Analysis.PNG)
-
+![Product Analysis](./Product%20Analysis.PNG)
 
 
 **7. Conclusion**
