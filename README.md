@@ -46,24 +46,22 @@ Explores customer information and customer-related business data.
   
 **6. DashBoard Sceenshots**
 
-  
 ### 1. Executive Dashboard
-## Dashboard Screenshots
+![Executive Dashboard](./Adventure%20Dashboard/executive%20dashboard.png)
 
-### Executive Dashboard
+### 2. Customer Analysis
+![Customer Analysis](./Adventure%20Dashboard/customer%20analysis.png)
 
-![Executive Dashboard](./Adventure Dashboard/Executive-Dashboard.png)
-### 2. Customer Analysis Dashboard
-![Customer Analysis](Customer-Analysis.png)
+### 3. Map Analysis
+![Map Analysis](./Adventure%20Dashboard/map%20analysis.png)
 
-### 3. Map Analysis Dashboard
-![Map Analysis](Map-Analysis.png)
+### 4. Product Analysis
+![Product Analysis](./Adventure%20Dashboard/product%20analysis.png)
+  
 
-### 4. Product Analysis Dashboard
-![Product Analysis](Product-Analysis.png)
-   
 
-**8. Conclusion**
+
+**7. Conclusion**
 
 This project demonstrates how Power BI can transform business data into meaningful visual insights. It helped me develop practical skills in data analysis, DAX, Power Query, data modeling, and business intelligence.
 
